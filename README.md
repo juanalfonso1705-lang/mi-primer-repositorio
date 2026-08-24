@@ -6,4 +6,5 @@ Juan Pablo Alfonso
 -Git
 -GitHub
 -Markdown
-## Apreender a utilizar repositorios y control de versiones
+## Objetivo
+Apreender a utilizar repositorios y control de versiones
